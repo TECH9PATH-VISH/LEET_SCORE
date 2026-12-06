@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Monotonic Stack
 |  |
