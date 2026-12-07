@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0237-delete-node-in-a-linked-list) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0021-merge-two-sorted-lists) |
 | [0234-palindrome-linked-list](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
