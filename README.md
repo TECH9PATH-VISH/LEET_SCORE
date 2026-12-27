@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3908-valid-digit-number) |
 ## Hash Table
 |  |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/4020-elevator-requests-i) |
 ## Number Theory
 |  |
