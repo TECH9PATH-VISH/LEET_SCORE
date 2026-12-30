@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1148-article-views-i) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1587-bank-account-summary-ii](https://github.com/TECH9PATH-VISH/LEET_SCORE/tree/master/1587-bank-account-summary-ii) |
 <!---LeetCode Topics End-->
